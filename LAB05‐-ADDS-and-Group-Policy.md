@@ -1,0 +1,1 @@
+I'm going to look over all of the past assignments and look over the videos that were sent in the assignments.
