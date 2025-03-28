@@ -1,0 +1,1 @@
+to join the domain from my web01 vm I used the command "realm join --user=administrator@TREVOR.LOCAL TREVOR.LOCAL". I had originally tried "realm join --user=administrator@trevor.local trevor.local", this didn't work because my domain was with capital weapons not lowercase.
